@@ -40,6 +40,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
 - [Healify](https://www.healify.ai/) - AI health coach that reads Apple Health data and gives personal nutrition, sleep and workout advice.
+- [Marrow](https://marrowhealthapp.com/) - Free iPhone and Android app that tracks food, workouts, sleep and every Apple Health metric, exports it to CSV, JSON, InfluxDB and Grafana, and connects it to Claude and other AI assistants over MCP.
 
 # Biolabs
 - [Appropedia](https://www.appropedia.org/Open-source_Lab)
