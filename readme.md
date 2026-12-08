@@ -40,6 +40,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
 - [Healify](https://www.healify.ai/) - AI health coach that reads Apple Health data and gives personal nutrition, sleep and workout advice.
+- [PeptideCompare.co](https://peptidecompare.co/) - Dated prices from US online clinics for prescribed peptides and NAD+ (BPC-157, sermorelin, NAD+ and others), each read from the clinic's own page, with each compound's FDA status and an open CC BY dataset.
 
 # Biolabs
 - [Appropedia](https://www.appropedia.org/Open-source_Lab)
