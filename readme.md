@@ -40,6 +40,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
 - [Healify](https://www.healify.ai/) - AI health coach that reads Apple Health data and gives personal nutrition, sleep and workout advice.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language health reference (CC BY 4.0) with 41 free browser-private clinical and nutrition calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, 90-minute sleep cycles), 5 SKILL.md agent skills, and a zero-auth Remote MCP server.
 
 # Biolabs
 - [Appropedia](https://www.appropedia.org/Open-source_Lab)
